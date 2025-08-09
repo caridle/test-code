@@ -1,0 +1,12 @@
+{
+  "id": "external-memo-plugin",
+  "name": "备忘录插件",
+  "description": "一个简单易用的备忘录外部插件",
+  "version": "1.0.0",
+  "author": "插件开发者",
+  "homepage": "https://github.com/developer/external-memo-plugin",
+  "icon": "./assets/icon.png",
+  "permissions": ["storage"],
+  "dependencies": [],
+  "entry": "dist/index.js"
+}

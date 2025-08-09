@@ -1,0 +1,26 @@
+{
+  "id": "ai-chat-plugin",
+  "name": "AI聊天助手",
+  "description": "一个智能AI聊天插件，支持与AI助手进行对话",
+  "version": "1.0.0",
+  "author": "Plugin Developer",
+  "homepage": "https://github.com/example/ai-chat-plugin",
+  "repository": "https://github.com/example/ai-chat-plugin",
+  "keywords": ["ai", "chat", "assistant", "conversation"],
+  "category": "productivity",
+  "dependencies": {
+    "react": ">=18.0.0",
+    "lucide-react": ">=0.263.0"
+  },
+  "config": {
+    "maxMessages": 100,
+    "autoSave": true,
+    "supportedAIServices": ["openai", "claude", "gemini"]
+  },
+  "permissions": [
+    "storage",
+    "network"
+  ],
+  "entry": "index.tsx",
+  "minAppVersion": "1.0.0"
+}

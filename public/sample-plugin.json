@@ -1,0 +1,10 @@
+{
+  "id": "sample-external-plugin",
+  "name": "示例外部插件",
+  "description": "这是一个通过URL安装的示例插件",
+  "version": "1.0.0",
+  "config": {
+    "maxItems": 50,
+    "theme": "light"
+  }
+}
